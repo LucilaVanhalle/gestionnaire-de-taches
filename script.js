@@ -98,7 +98,7 @@ formulaire.addEventListener("submit", function (event) {
     if (valeurTitre === "") {
         alert("Le titre est obligatoire");
         return;
-    }
+    };
 
     // Création d'un objet
     let nouvelleTache = {
