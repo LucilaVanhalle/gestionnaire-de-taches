@@ -1,5 +1,6 @@
 # Gestionnaire de Tâches (To-Do List)
 **Cadre :** Projet de validation - JavaScript
+
 **Date de rendu :** Vendredi 16 janvier 2026
 
 ## Description du projet
@@ -11,7 +12,7 @@ L'objectif principal était de mobiliser les compétences acquises en cours : ma
 
 L'application répond au cahier des charges suivant :
 1. Ajout de tâche : Création d'une tâche avec un titre et une description via un formulaire.
-2. Affichage dynamique : Injection des tâches dans le DOM (<ul>) dès leur création.
+2. Affichage dynamique : Injection des tâches dans le DOM (<*ul*>) dès leur création.
 3. Suivi (État) : Possibilité de marquer une tâche comme "terminée" (changement visuel avec effet barré).
 4. Suppression : Retrait d'une tâche de la liste.
 5. Persistance des données : Sauvegarde automatique dans le localStorage. Les tâches restent visibles même après la fermeture du navigateur.
@@ -19,7 +20,7 @@ L'application répond au cahier des charges suivant :
 ## Choix Techniques
 
 **Structure (HTML)**
-- Utilisation sémantique des balises (<form>, <ul>, <li>).
+- Utilisation sémantique des balises (<*form*>, <*ul*>, <*li*>).
 - Formulaire avec champs requis (required) pour garantir la saisie d'un titre.
 **Mise en forme (CSS)**
 - Design épuré.
